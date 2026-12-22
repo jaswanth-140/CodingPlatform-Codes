@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
 | Problem Name | Difficulty |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0169-majority-element/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/0295-find-median-from-data-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -172,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0011-container-with-most-water/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -236,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0169-majority-element](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0169-majority-element/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
