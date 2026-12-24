@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/0007-reverse-integer) |
+| [0062-unique-paths](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0069-sqrtx/) | Easy |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0062-unique-paths/) | Medium |
 | [0322-coin-change](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0322-coin-change/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Knapsack Problem
@@ -280,6 +282,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0069-sqrtx/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
 <hr>
 
