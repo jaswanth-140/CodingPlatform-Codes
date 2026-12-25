@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0011-container-with-most-water/) | Medium |
 | [0016-3sum-closest](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0016-3sum-closest/) | Medium |
 | [0027-remove-element](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0027-remove-element/) | Easy |
+| [0063-unique-paths-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0063-unique-paths-ii/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0136-single-number](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0169-majority-element/) | Easy |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0063-unique-paths-ii/) | Medium |
 | [0322-coin-change](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0322-coin-change/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Knapsack Problem
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0063-unique-paths-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0063-unique-paths-ii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
