@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0138-copy-list-with-random-pointer](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -293,6 +294,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0062-unique-paths/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0021-merge-two-sorted-lists/) | Easy |
 <!---LeetCode Topics End-->
 <hr>
 
