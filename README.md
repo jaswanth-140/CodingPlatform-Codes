@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0136-single-number](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0169-majority-element/) | Easy |
+| [0200-number-of-islands](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/0283-move-zeroes) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0112-path-sum/) | Easy |
+| [0200-number-of-islands](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0112-path-sum/) | Easy |
+| [0200-number-of-islands](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [0322-coin-change](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0322-coin-change/) | Medium |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -276,11 +279,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0063-unique-paths-ii](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0063-unique-paths-ii/) | Medium |
+| [0200-number-of-islands](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
