@@ -307,6 +307,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/0021-merge-two-sorted-lists/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/jaswanth-140/CodingPlatform-Codes/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
 <hr>
 
